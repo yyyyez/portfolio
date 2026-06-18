@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-label="AI brand visual artwork">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0a0f0e"/>
+      <stop offset="0.55" stop-color="#13201d"/>
+      <stop offset="1" stop-color="#050606"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="62%" cy="38%" r="55%">
+      <stop offset="0" stop-color="#8de8d6" stop-opacity="0.8"/>
+      <stop offset="0.32" stop-color="#8de8d6" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8de8d6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.92" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.16"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1200" height="820" fill="url(#bg)"/>
+  <rect width="1200" height="820" fill="url(#glow)"/>
+  <g opacity="0.5" fill="none">
+    <path d="M170 612C326 482 433 516 560 388C684 263 834 220 1038 186" stroke="#d4ad6c" stroke-width="2"/>
+    <path d="M136 244C338 340 486 283 622 392C758 501 890 524 1062 410" stroke="#8de8d6" stroke-width="2"/>
+    <path d="M234 694L444 188L684 684L920 182" stroke="#f4f1e7" stroke-opacity="0.18" stroke-width="1.5"/>
+  </g>
+  <g opacity="0.55">
+    <circle cx="642" cy="392" r="170" fill="none" stroke="#8de8d6" stroke-opacity="0.34" stroke-width="2"/>
+    <circle cx="642" cy="392" r="108" fill="none" stroke="#d4ad6c" stroke-opacity="0.35" stroke-width="2"/>
+    <circle cx="642" cy="392" r="26" fill="#f4f1e7" fill-opacity="0.64"/>
+  </g>
+  <g opacity="0.32" stroke="#f4f1e7" stroke-width="1">
+    <path d="M0 160H1200M0 320H1200M0 480H1200M0 640H1200"/>
+    <path d="M180 0V820M360 0V820M540 0V820M720 0V820M900 0V820M1080 0V820"/>
+  </g>
+  <rect width="1200" height="820" filter="url(#grain)" opacity="0.4"/>
+</svg>

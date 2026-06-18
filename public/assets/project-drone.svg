@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-label="Aerial vision artwork">
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#060908"/>
+      <stop offset="0.5" stop-color="#111918"/>
+      <stop offset="1" stop-color="#050606"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="70%" cy="28%" r="42%">
+      <stop offset="0" stop-color="#d4ad6c" stop-opacity="0.54"/>
+      <stop offset="1" stop-color="#d4ad6c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="820" fill="url(#sky)"/>
+  <rect width="1200" height="820" fill="url(#sun)"/>
+  <g stroke="#8de8d6" stroke-opacity="0.25" fill="none">
+    <path d="M-20 640C160 560 314 538 500 592C724 656 900 620 1220 462"/>
+    <path d="M-20 702C160 622 314 602 500 654C724 718 900 682 1220 524"/>
+    <path d="M-20 764C160 684 314 664 500 716C724 780 900 744 1220 586"/>
+  </g>
+  <g transform="translate(604 298)" stroke="#f4f1e7" stroke-width="2" stroke-linecap="round" opacity="0.82">
+    <path d="M-98 0H98M0-70V70"/>
+    <circle cx="-132" cy="0" r="44" fill="none"/>
+    <circle cx="132" cy="0" r="44" fill="none"/>
+    <circle cx="0" cy="-104" r="44" fill="none"/>
+    <circle cx="0" cy="104" r="44" fill="none"/>
+    <rect x="-42" y="-28" width="84" height="56" rx="10" fill="#050606" fill-opacity="0.55"/>
+  </g>
+  <g opacity="0.32" stroke="#f4f1e7">
+    <path d="M120 120H318V318H120zM882 502h198v198H882z"/>
+    <path d="M120 219H318M219 120V318M882 601H1080M981 502V700"/>
+  </g>
+</svg>
