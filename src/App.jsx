@@ -15,7 +15,7 @@ import {
 import { portfolioContent } from './content.js'
 
 const strengthIcons = [BrainCircuit, Palette, MousePointer2, Sparkles, BadgeCheck, Contact]
-const heroVideoSrc = '/assets/hero-background.mp4'
+const heroVideoSrc = `${import.meta.env.BASE_URL}assets/hero-background.mp4`
 
 const copyByLanguage = {
   zh: {

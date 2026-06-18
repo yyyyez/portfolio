@@ -1,9 +1,12 @@
+// 部署在子路径（如 GitHub Pages 的 /portfolio/）时，资源路径需带前缀
+const ASSETS = `${import.meta.env.BASE_URL}assets/`
+
 export const portfolioContent = {
   person: {
     name: '张昊天',
     title: '视觉设计师 / AI设计师 / 品牌设计师',
     location: '山东',
-    profileImage: '/assets/portrait.jpg',
+    profileImage: `${ASSETS}portrait.jpg`,
     intro:
       '我关注视觉系统、AI辅助创意与品牌表达之间的连接。拥有网站设计、网页开发基础、Photoshop与多种办公软件使用经验，也经历过工程学习、服役训练、无人机执照培训和团队协作项目，擅长把复杂信息整理成清晰、有秩序的视觉表达。',
   },
@@ -52,26 +55,26 @@ export const portfolioContent = {
     {
       title: 'AI品牌视觉实验',
       category: 'AI Design / Brand System',
-      image: '/assets/project-ai-brand.svg',
+      image: `${ASSETS}project-ai-brand.svg`,
       description: '以AI生成流程辅助视觉发散，建立从关键词、视觉情绪到品牌画面的快速验证路径。',
     },
     {
       title: '个人电商网站',
       category: 'Web Design / E-Commerce',
-      image: '/assets/project-commerce.svg',
+      image: `${ASSETS}project-commerce.svg`,
       description: '围绕商品展示、页面层级与转化路径进行网页设计与前端实践。',
       link: 'https://pershop-ibvgpvrc.manus.space/products',
     },
     {
       title: '无人机影像视觉策划',
       category: 'Aerial Vision / Content',
-      image: '/assets/project-drone.svg',
+      image: `${ASSETS}project-drone.svg`,
       description: '结合无人机执照训练经验，探索空中影像、场景规划与品牌内容表达。',
     },
     {
       title: '网页设计课程作品',
       category: 'HTML / Visual Layout',
-      image: '/assets/project-web-layout.svg',
+      image: `${ASSETS}project-web-layout.svg`,
       description: '基于HTML网页设计与网站开发课程，沉淀界面排版、信息组织和交互基础。',
     },
   ],
